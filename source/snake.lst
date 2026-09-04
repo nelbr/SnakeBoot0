@@ -40,7 +40,7 @@ c0e8 =                  DRVMOTOR        equ     $C0E8
                         ; Apple II monitor routines
                         ;-----------------------------------------------------
                         
-e003 =                  BASIC           equ     $E003
+e000 =                  BASIC           equ     $E000
                         
 f800 =                  PLOT            equ     $F800
 f819 =                  HLINE           equ     $F819
@@ -471,7 +471,7 @@ fdda =                  PRBYTE          equ     $FDDA
 08b1 : f022                     beq     EAT_FRUIT
                         
 08b3 : 203aff           WIN     jsr     BELL
-08b6 : 4c03e0                   jmp     BASIC
+08b6 : 4c00e0                   jmp     BASIC
                         
 08b9 :                  COLLISION_DONE
                         

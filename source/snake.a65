@@ -36,7 +36,7 @@ DRVMOTOR        equ     $C0E8
 ; Apple II monitor routines
 ;---------------------------------------------------------------
 
-BASIC           equ     $E003
+BASIC           equ     $E000
 
 PLOT            equ     $F800
 HLINE           equ     $F819
